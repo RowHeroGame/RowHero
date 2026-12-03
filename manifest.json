@@ -4,10 +4,10 @@
     "url": "https://github.com/lfairclo/theo-game-launcher/releases/download/launcher/GameLauncher.zip"
   },
   "game": {
-    "version": "1.4.4",
-    "url": "https://github.com/lfairclo/theo-game-launcher/releases/download/game/RowHero.zip",
-    "changelog": "Changed song order slightly aswell as cutscene and loading times.",
-    "sizeMB": 1400
+    "version": "1.4.5",
+    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.5/RowHero.zip",
+    "changelog": "- Practice mode: click or drag the progress bar to jump anywhere; new speeds (full, 90%, 75%, 2/3); fixed music and notes drifting apart after using checkpoints.\n- New PBs and world records now get a big stamped badge, a fanfare and confetti; the in-race PB now shows the right song's best.\n- Coaches now keep to their side (German and Donald bow, Sam stroke); \"made with Unity 6\" screen is back; the leaderboards small print is easier to read.",
+    "sizeMB": 172
   },
   "gameData": {
     "version": "1.0.1",
@@ -19,9 +19,9 @@
     "url": "https://github.com/RowHeroGame/RowHero/releases/download/launcher-mac/RowHeroLauncher-mac.zip"
   },
   "gameMac": {
-    "version": "1.1.0",
-    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-mac/RowHero-mac.zip",
-    "changelog": "- Row Hero on a Mac for the first time",
-    "sizeMB": 900
+    "version": "1.4.5",
+    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.5/RowHero-mac.zip",
+    "changelog": "- Practice mode: click or drag the progress bar to jump anywhere; new speeds (full, 90%, 75%, 2/3); fixed music and notes drifting apart after using checkpoints.\n- New PBs and world records now get a big stamped badge, a fanfare and confetti; the in-race PB now shows the right song's best.\n- Coaches now keep to their side (German and Donald bow, Sam stroke); \"made with Unity 6\" screen is back; the leaderboards small print is easier to read.",
+    "sizeMB": 187
   }
 }
