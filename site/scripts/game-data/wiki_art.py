@@ -10,7 +10,7 @@ import unity_extract  # noqa: E402
 
 # Resources/PlayerIcons/<n> is the portrait of the rower or coach whose Rower.index is n.
 ROWERS = {0: "nathaniel", 1: "theo-f", 2: "paul", 3: "theo-m", 4: "wilder", 5: "edward",
-          6: "guy", 7: "jacapo", 8: "jonathan", 9: "alex", 10: "jamie", 11: "jordan",
+          6: "guy", 7: "jacopo", 8: "jonathan", 9: "alex", 10: "jamie", 11: "jordan",
           12: "casey", 13: "frankie", 14: "robin"}
 COACHES = {20: "bobby", 21: "german", 22: "sam", 23: "dickie", 24: "donald", 25: "matt", 26: "charlie"}
 ACHIEVEMENT_ICONS = ["charles", "river", "nat", "henley", "nobuy", "crew", "record", "note", "star",

@@ -12,7 +12,7 @@ import json, os, sys, wave
 
 # Regatta -> song per round (None = shop). Round 6 is the boss. From Charles/River/Nat/Henley.songByRound.
 REGATTAS = {
-    "head-of-the-charles": ["Chamber Of Reflection", None, "A horse with no name", None, "Down Under", "Feel good inc"],
+    "head-of-the-charles": ["Chamber Of Reflection", None, "Feel good inc", None, "Down Under", "A horse with no name"],
     "head-of-the-river": ["Could you be loved", "Brazil", None, "Gold", None, "Californication"],
     "nat-schools": ["Longview", None, "Highwayman", "Tangerine", None, "Little black submarines"],
     "henley": ["Fortunate son", None, "Lady hear me tonight", "Move on up", "Seventeen going under", "The chain"],
@@ -37,14 +37,14 @@ ARTIST = {  # SongCatalog.defaultArtists
     "seventeen going under": "Sam Fender", "the chain": "Fleetwood Mac", "lady hear me tonight": "Modjo",
     "little black submarines": "The Black Keys",
 }
-DIFFICULTY = {  # SongCatalog.defaultDifficulties
-    "a horse with no name": "Easy", "down under": "Medium", "feel good inc": "Medium", "tangerine": "Hard",
+DIFFICULTY = {  # SongCatalog.defaultDifficulties (difficultyOverrides wins where both are set)
+    "a horse with no name": "Medium", "down under": "Medium", "feel good inc": "Medium", "tangerine": "Hard",
     "chamber of reflection": "Easy", "could you be loved": "Medium", "highwayman": "Hard", "californication": "Hard",
     "la bamba": "Hard", "longview": "Medium", "gold": "Medium", "fortunate son": "Expert",
     "little black submarines": "Expert", "brazil": "Medium", "lady hear me tonight": "Expert",
     "move on up": "Expert", "seventeen going under": "Expert", "the chain": "Expert",
 }
-GAP_MS = {"feel good inc": 500, "californication": 300, "little black submarines": 500, "the chain": 500}  # NoteGap.SongMs
+GAP_MS = {"a horse with no name": 500, "californication": 300, "little black submarines": 500, "the chain": 500}  # NoteGap.SongMs
 DEFAULT_GAP_MS = 500  # NoteGap.DefaultMs and every entry of NoteGap.RegattaMs
 
 
