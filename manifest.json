@@ -4,10 +4,10 @@
     "url": "https://github.com/lfairclo/theo-game-launcher/releases/download/launcher/GameLauncher.zip"
   },
   "game": {
-    "version": "1.4.6",
-    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.6/RowHero.zip",
-    "changelog": "- Practice any song from the main menu, now with 50% and 25% speeds\n- Three final bosses: Race Offs, Final Trials and Worlds\n- New achievement: Wax On, Wax Off\n- Meditation mode removed\n- New option for short loading screens\n- Career-only song leaderboards\n- Collected rowers now only join your club at the regattas where you collected them\n- Custom songs no longer have a note limit\n- Rowers can only sit on their own side of the boat, and anyone who can't row a seat is greyed out",
-    "sizeMB": 167
+    "version": "1.4.7",
+    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.7/RowHero.zip",
+    "changelog": "- Final bosses now have an intro: a VS screen with your opponents, then a slide showing where you're racing\n- Pick your own crew for the final bosses: a pair for the Race Offs and a four for the Final Trials (Theo still rows bow at the Worlds)\n- The Worlds in Tokyo is now always at night, with a lit-up skyline and reflections in the water",
+    "sizeMB": 173
   },
   "gameData": {
     "version": "1.0.1",
@@ -19,9 +19,9 @@
     "url": "https://github.com/RowHeroGame/RowHero/releases/download/launcher-mac/RowHeroLauncher-mac.zip"
   },
   "gameMac": {
-    "version": "1.4.6",
-    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.6/RowHero-mac.zip",
-    "changelog": "- Practice any song from the main menu, now with 50% and 25% speeds\n- Three final bosses: Race Offs, Final Trials and Worlds\n- New achievement: Wax On, Wax Off\n- Meditation mode removed\n- New option for short loading screens\n- Career-only song leaderboards\n- Collected rowers now only join your club at the regattas where you collected them\n- Custom songs no longer have a note limit\n- Rowers can only sit on their own side of the boat, and anyone who can't row a seat is greyed out",
-    "sizeMB": 183
+    "version": "1.4.7",
+    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.7/RowHero-mac.zip",
+    "changelog": "- Final bosses now have an intro: a VS screen with your opponents, then a slide showing where you're racing\n- Pick your own crew for the final bosses: a pair for the Race Offs and a four for the Final Trials (Theo still rows bow at the Worlds)\n- The Worlds in Tokyo is now always at night, with a lit-up skyline and reflections in the water",
+    "sizeMB": 188
   }
 }
