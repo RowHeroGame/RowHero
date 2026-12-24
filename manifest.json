@@ -4,10 +4,10 @@
     "url": "https://github.com/lfairclo/theo-game-launcher/releases/download/launcher/GameLauncher.zip"
   },
   "game": {
-    "version": "1.4.5",
-    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.5/RowHero.zip",
-    "changelog": "- Practice mode: click or drag the progress bar to jump anywhere; new speeds (full, 90%, 75%, 2/3); fixed music and notes drifting apart after using checkpoints.\n- New PBs and world records now get a big stamped badge, a fanfare and confetti; the in-race PB now shows the right song's best.\n- Coaches now keep to their side (German and Donald bow, Sam stroke); \"made with Unity 6\" screen is back; the leaderboards small print is easier to read.",
-    "sizeMB": 172
+    "version": "1.4.6",
+    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.6/RowHero.zip",
+    "changelog": "- Practice any song from the main menu, now with 50% and 25% speeds\n- Three final bosses: Race Offs, Final Trials and Worlds\n- New achievement: Wax On, Wax Off\n- Meditation mode removed\n- New option for short loading screens\n- Career-only song leaderboards\n- Collected rowers now only join your club at the regattas where you collected them\n- Custom songs no longer have a note limit\n- Rowers can only sit on their own side of the boat, and anyone who can't row a seat is greyed out",
+    "sizeMB": 167
   },
   "gameData": {
     "version": "1.0.1",
@@ -19,9 +19,9 @@
     "url": "https://github.com/RowHeroGame/RowHero/releases/download/launcher-mac/RowHeroLauncher-mac.zip"
   },
   "gameMac": {
-    "version": "1.4.5",
-    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.5/RowHero-mac.zip",
-    "changelog": "- Practice mode: click or drag the progress bar to jump anywhere; new speeds (full, 90%, 75%, 2/3); fixed music and notes drifting apart after using checkpoints.\n- New PBs and world records now get a big stamped badge, a fanfare and confetti; the in-race PB now shows the right song's best.\n- Coaches now keep to their side (German and Donald bow, Sam stroke); \"made with Unity 6\" screen is back; the leaderboards small print is easier to read.",
-    "sizeMB": 187
+    "version": "1.4.6",
+    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.6/RowHero-mac.zip",
+    "changelog": "- Practice any song from the main menu, now with 50% and 25% speeds\n- Three final bosses: Race Offs, Final Trials and Worlds\n- New achievement: Wax On, Wax Off\n- Meditation mode removed\n- New option for short loading screens\n- Career-only song leaderboards\n- Collected rowers now only join your club at the regattas where you collected them\n- Custom songs no longer have a note limit\n- Rowers can only sit on their own side of the boat, and anyone who can't row a seat is greyed out",
+    "sizeMB": 183
   }
 }
