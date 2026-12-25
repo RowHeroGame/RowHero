@@ -156,6 +156,12 @@ html[data-os="mobile"] .plat .btn, html[data-os="other"] .plat .btn { color: var
 .steps li::before { content: counter(s); font-family: var(--pixel); font-weight: 700; font-size: 1.0625rem; width: 40px; height: 40px; display: grid; place-items: center; background: var(--river-deep); color: var(--oar); }
 .note { margin: 20px 0 0; padding: 16px; background: var(--river-deep); font-size: 1rem; color: var(--mist); }
 .note b { color: var(--foam); }
+.note p { margin: 0; }
+.note p + p { margin-top: 12px; }
+.note ol { display: grid; gap: 8px; margin: 12px 0; padding-left: 1.5em; }
+.note li::marker { color: var(--oar); font-weight: 700; }
+/* A command to copy: one click selects all of it, and it wraps rather than widening the card */
+.cmd { display: block; margin: 8px 0; padding: 12px; background: var(--river); color: var(--foam); font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.875rem; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
 .also { margin: 24px 0 0; font-size: 1rem; color: var(--mist); }
 .alt-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-family: var(--pixel); font-size: 0.9375rem; color: var(--oar); text-underline-offset: 4px; }
 
@@ -272,9 +278,21 @@ html[data-os="mobile"] .plat .btn, html[data-os="other"] .plat .btn { color: var
               <ol class="steps">
                 <li>Download and open the zip</li>
                 <li>Drag RowHero Launcher into Applications</li>
-                <li>Right-click it, choose Open, and row</li>
+                <li>Allow it (see below), then open it and row</li>
               </ol>
-              <p class="note"><b>Mac won't open it?</b> The launcher isn't signed by Apple yet. The first time, <b>right-click</b> it and choose <b>Open</b>, then <b>Open</b> again. If that doesn't work, go to <b>System Settings &gt; Privacy &amp; Security</b> and click <b>Open Anyway</b>. After that it opens normally, installs the game and songs, and keeps them up to date.</p>
+              <div class="note">
+                <p><b>How to allow it.</b> The launcher isn't signed by Apple yet, so your Mac blocks it. Do this once, before you open it:</p>
+                <ol>
+                  <li>Open <b>Terminal</b>. It's in Applications, in the Utilities folder.</li>
+                  <li>Copy this line, paste it into Terminal and press Return:
+                    <code class="cmd">xattr -dr com.apple.quarantine "/Applications/RowHero Launcher.app"</code>
+                    If your Mac warns you about pasting, choose <b>Paste Anyway</b>.</li>
+                  <li>Open <b>RowHero Launcher</b>. If your Mac asks to install Rosetta, click <b>Install</b>.</li>
+                </ol>
+                <p>The line removes the "downloaded from the internet" mark from the launcher and nothing else. If Terminal shows no message, it worked.</p>
+                <p><b>Mac says it's damaged?</b> It isn't. Click <b>Cancel</b>, not <b>Move to Bin</b>, then follow the steps above.</p>
+                <p>After that it opens normally, installs the game and songs, and keeps them up to date.</p>
+              </div>
             </div>
           </div>
         </article>
