@@ -4,10 +4,10 @@
     "url": "https://github.com/lfairclo/theo-game-launcher/releases/download/launcher/GameLauncher.zip"
   },
   "game": {
-    "version": "1.4.7",
-    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.7/RowHero.zip",
-    "changelog": "- Final bosses now have an intro: a VS screen with your opponents, then a slide showing where you're racing\n- Pick your own crew for the final bosses: a pair for the Race Offs and a four for the Final Trials (Theo still rows bow at the Worlds)\n- The Worlds in Tokyo is now always at night, with a lit-up skyline and reflections in the water",
-    "sizeMB": 173
+    "version": "1.4.8",
+    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.8/RowHero.zip",
+    "changelog": "- New arrival films for all four regattas\n- Final boss intros now have music, real lightning strikes, rain and new lettering\n- Choose Theo's partner at the Race Offs, and they stay with him for the Worlds\n- Coaches you've unlocked can row in the final bosses, unless you're racing against them\n- Power-ups, including coaches' powers, are off in the final bosses, and the game now tells you so\n- Reflections in Tokyo now line up with the buildings and the moon\n- \"Press any key\" prompts are now small text in the bottom right corner",
+    "sizeMB": 311
   },
   "gameData": {
     "version": "1.0.1",
@@ -19,9 +19,9 @@
     "url": "https://github.com/RowHeroGame/RowHero/releases/download/launcher-mac/RowHeroLauncher-mac.zip"
   },
   "gameMac": {
-    "version": "1.4.7",
-    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.7/RowHero-mac.zip",
-    "changelog": "- Final bosses now have an intro: a VS screen with your opponents, then a slide showing where you're racing\n- Pick your own crew for the final bosses: a pair for the Race Offs and a four for the Final Trials (Theo still rows bow at the Worlds)\n- The Worlds in Tokyo is now always at night, with a lit-up skyline and reflections in the water",
-    "sizeMB": 188
+    "version": "1.4.8",
+    "url": "https://github.com/RowHeroGame/RowHero/releases/download/game-v1.4.8/RowHero-mac.zip",
+    "changelog": "- New arrival films for all four regattas\n- Final boss intros now have music, real lightning strikes, rain and new lettering\n- Choose Theo's partner at the Race Offs, and they stay with him for the Worlds\n- Coaches you've unlocked can row in the final bosses, unless you're racing against them\n- Power-ups, including coaches' powers, are off in the final bosses, and the game now tells you so\n- Reflections in Tokyo now line up with the buildings and the moon\n- \"Press any key\" prompts are now small text in the bottom right corner",
+    "sizeMB": 327
   }
 }
