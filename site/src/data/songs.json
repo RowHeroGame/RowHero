@@ -10,14 +10,14 @@
     "length": 232
   },
   {
-    "id": "a-horse-with-no-name",
-    "title": "A Horse With No Name",
-    "artist": "America",
+    "id": "feel-good-inc",
+    "title": "Feel Good Inc.",
+    "artist": "Gorillaz",
     "regatta": "head-of-the-charles",
     "round": 3,
-    "difficulty": "Easy",
-    "notes": 781,
-    "length": 254
+    "difficulty": "Medium",
+    "notes": 456,
+    "length": 223
   },
   {
     "id": "down-under",
@@ -30,14 +30,14 @@
     "length": 232
   },
   {
-    "id": "feel-good-inc",
-    "title": "Feel Good Inc.",
-    "artist": "Gorillaz",
+    "id": "a-horse-with-no-name",
+    "title": "A Horse With No Name",
+    "artist": "America",
     "regatta": "head-of-the-charles",
     "round": 6,
     "difficulty": "Medium",
-    "notes": 456,
-    "length": 223
+    "notes": 781,
+    "length": 254
   },
   {
     "id": "could-you-be-loved",

@@ -1,0 +1,68 @@
+# Signs the Mac launcher so macOS stops calling it "damaged". Takes RowHeroLauncher-mac.zip from the launcher-mac
+# release, signs the whole app on a Mac, and leaves the signed zip on this run's page. It never changes the release.
+#
+# Run it for every new launcher zip: Actions → Sign Mac launcher → Run workflow. Then download the zip from the run,
+# try it on a Mac, and swap it in on the launcher-mac release under the same file name. Don't unzip and re-zip it
+# on the way: the .dll signatures live in extended attributes, which most zip tools drop.
+#
+# This is free "ad-hoc" signing, with no Apple account. Players still have to allow the app once, in System Settings →
+# Privacy & Security → Open Anyway. Only a paid Apple Developer account (Developer ID + notarisation) removes that.
+name: Sign Mac launcher
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths: [.github/workflows/sign-mac-launcher.yml]
+
+permissions:
+  contents: read
+
+env:
+  ZIP_URL: https://github.com/RowHeroGame/RowHero/releases/download/launcher-mac/RowHeroLauncher-mac.zip
+  APP: RowHero Launcher.app
+  EXE: RowHeroLauncher
+
+jobs:
+  sign:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Download the launcher
+        run: |
+          mkdir original signed check
+          curl -fsSL -o original.zip "$ZIP_URL"
+          ditto -x -k original.zip original
+          ditto "original/$APP" "signed/$APP"
+
+      - name: Show the signature before (allowed to fail)
+        run: |
+          codesign --verify --deep --strict --verbose=2 "original/$APP" || true
+          spctl --assess --type execute -vv "original/$APP" || true
+
+      # Everything beside the main program first, .dll and .json files included, then the app as a whole.
+      # No hardened runtime: without extra entitlements it stops .NET apps from starting.
+      - name: Sign
+        run: |
+          find "signed/$APP/Contents/MacOS" -type f ! -name "$EXE" -print0 | xargs -0 codesign --force --sign -
+          codesign --force --sign - "signed/$APP"
+
+      - name: Zip
+        run: ditto -c -k --sequesterRsrc --keepParent "signed/$APP" RowHeroLauncher-mac.zip
+
+      # Checks the zip players will get, not the folder it was made from.
+      - name: Check the signature in the finished zip
+        run: |
+          ditto -x -k RowHeroLauncher-mac.zip check
+          codesign --verify --deep --strict --verbose=2 "check/$APP"
+          test -x "check/$APP/Contents/MacOS/$EXE"
+          codesign --display --verbose=2 "check/$APP"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          path: RowHeroLauncher-mac.zip
+          archive: false
+          if-no-files-found: error
